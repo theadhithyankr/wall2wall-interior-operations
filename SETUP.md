@@ -1,7 +1,7 @@
 # Wall2Wall App Setup Guide
 
 ## Repository
-- **GitHub Repository**: https://github.com/theadhithyankr/Wall2Wall.git
+- **GitHub Repository**: https://github.com/theadhithyankr/wall2wall-interior-operations.git
 
 ## Prerequisites
 
@@ -29,8 +29,8 @@ Before running this app, make sure you have the following installed on your syst
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/theadhithyankr/Wall2Wall.git
-cd Wall2Wall
+git clone https://github.com/theadhithyankr/wall2wall-interior-operations.git
+cd wall2wall-interior-operations
 ```
 
 ### 2. Install Dependencies
@@ -70,7 +70,7 @@ After starting the development server, you can:
 ## Project Structure
 
 ```
-Wall2Wall/
+wall2wall-interior-operations/
 ├── app/                    # App screens and navigation
 │   ├── (tabs)/            # Tab-based screens
 │   ├── login.tsx          # Authentication screens
